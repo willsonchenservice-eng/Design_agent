@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/油画/《Portrait of a Man 》Jan van Eyck.jpg",
+  "analysis": {
+    "style": "northern renaissance classical",
+    "colors": [
+      "深红色",
+      "黑色",
+      "浅肤色"
+    ],
+    "composition": "半身胸像构图，人物头部居于画面上半区，纯黑背景完全突出主体，下半部分大面积深色负空间平衡画面重量，人物视线正对观者形成互动感",
+    "typography": "无字体排版元素",
+    "mood": "肃穆庄重，沉静写实，兼具古典艺术的厚重感与真实的人物情绪张力",
+    "quality_score": 10,
+    "elements": [
+      "褶皱细节丰富的红色包头巾",
+      "写实刻画的中老年男性肖像"
+    ],
+    "positive_features": [
+      "织物纹理、皮肤细节的写实刻画极为精湛，光影表现力极强",
+      "红黑高对比配色视觉冲击力强，人物神情塑造生动传神"
+    ],
+    "improvements": [
+      "若作为现代商用设计素材，可适当修复画面裂纹适配当代审美",
+      "若需附加文字信息，可在下半部分深色区域规划排版，避免干扰主体"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1750896386.0
+}

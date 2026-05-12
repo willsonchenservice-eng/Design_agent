@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/game_《黑神话悟空》美术240908/3D角色/chen-wang-screenshot024.jpg",
+  "analysis": {
+    "style": "oriental dark-fantasy",
+    "colors": [
+      "深灰色",
+      "古铜棕色",
+      "米白色"
+    ],
+    "composition": "采用居中半身构图，以极简渐变灰色背景弱化干扰，前侧方打光突出人物轮廓与细节，视觉重心完全聚焦于角色本身",
+    "typography": "无字体排版设计",
+    "mood": "诡谲阴冷，充满邪异的压迫感，带有东方神魔题材独有的肃杀氛围",
+    "quality_score": 9,
+    "elements": [
+      "刺突异化的僧侣人物造型",
+      "东方传统云纹纹身与宗教佛珠配饰"
+    ],
+    "positive_features": [
+      "建模细节质感极为出众，皮肤纹理、纹身、毛发、配饰的还原度和真实感极强",
+      "光影运用得当，精准烘托出角色凶悍邪异的气质"
+    ],
+    "improvements": [
+      "可增加适配的相关场景背景元素，丰富角色的叙事属性",
+      "可完整展示角色所持的武器，进一步强化角色的身份辨识度"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1725751352.0
+}

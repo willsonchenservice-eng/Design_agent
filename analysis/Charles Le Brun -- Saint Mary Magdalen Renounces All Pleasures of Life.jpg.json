@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/油画/Charles Le Brun -- Saint Mary Magdalen Renounces All Pleasures of Life.jpg",
+  "analysis": {
+    "style": "neoclassical（新古典主义）",
+    "colors": [
+      "米白色",
+      "宝蓝色",
+      "正红色"
+    ],
+    "composition": "采用中心构图，人物位于视觉核心位置，近景散落珠宝、中景人物、远景建筑海景形成清晰空间层次，强明暗对比突出人物主体，引导视线聚焦人物情绪",
+    "typography": "该作品为纯古典油画，无字体排版设计",
+    "mood": "充满古典悲剧的哀恸肃穆感，戏剧张力强烈，情绪感染力突出",
+    "quality_score": 9.5,
+    "elements": [
+      "身着古典服饰的哀恸女性人物",
+      "质感厚重的绸缎织物与散落的珠宝首饰"
+    ],
+    "positive_features": [
+      "织物、首饰等物件的质感刻画极致细腻写实，技法纯熟",
+      "光影与色彩搭配和谐，叙事性极强，人物情绪渲染感染力出众"
+    ],
+    "improvements": [
+      "若作为设计素材使用可补充适配的古典风格字体排版，强化主题传达",
+      "可适当压暗背景部分区域亮度，进一步提升人物的视觉突出度"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1748126986.0
+}

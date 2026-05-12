@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.wangzai.design-taste-agent.sync-eagle</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/bytedance/Desktop/Agents/Designer_Agents/scripts/sync-eagle-daemon.py</string>
+    </array>
+
+    <key>WatchPaths</key>
+    <array>
+        <string>/Users/bytedance/Pictures/旺仔的灵感库.library/images</string>
+        <string>/Users/bytedance/Pictures/旺仔的灵感库.library/metadata.json</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/bytedance/Desktop/Agents/Designer_Agents/logs/launchd.stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/bytedance/Desktop/Agents/Designer_Agents/logs/launchd.stderr.log</string>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/bytedance/Desktop/Agents/Designer_Agents</string>
+</dict>
+</plist>

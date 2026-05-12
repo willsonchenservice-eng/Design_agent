@@ -1,0 +1,30 @@
+{
+  "image_path": "website/images/油画/《Vase of Flowers》Anne Vallayer-Coster.jpg",
+  "analysis": {
+    "style": "classical baroque still life",
+    "colors": [
+      "宝蓝色",
+      "暖粉色",
+      "深褐色"
+    ],
+    "composition": "椭圆形画幅构图，视觉核心为中部的花束与花瓶，左下角的海螺平衡画面重心，暗调背景突出前景主体，虚实层次分明，整体重心稳定和谐",
+    "typography": "无字体排版元素",
+    "mood": "典雅静谧，复古华贵，充满古典艺术的沉静柔美氛围",
+    "quality_score": 9,
+    "elements": [
+      "簇状多彩混合花束",
+      "描金宝蓝色花瓶",
+      "海螺贝壳摆件"
+    ],
+    "positive_features": [
+      "色彩层次细腻丰富，光影处理自然柔和，花卉与器物的质感刻画生动逼真",
+      "构图平衡和谐，古典氛围感强烈，细节表现精致到位"
+    ],
+    "improvements": [
+      "可修复画幅边缘的磨损痕迹，提升作品完整度",
+      "可适当提亮暗部细节，增强暗部元素的辨识度"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1751309984.0
+}

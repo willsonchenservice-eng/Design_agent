@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/油画/Raphael – Portrait of Pope Julius II.jpg",
+  "analysis": {
+    "style": "classical renaissance realism",
+    "colors": [
+      "deep red",
+      "white",
+      "gold"
+    ],
+    "composition": "半身居中肖像构图，对称的座椅扶手平衡画面结构，深色背景弱化环境干扰，视觉重心集中在人物的面部与手部，整体布局稳重均衡，人物主体突出",
+    "typography": "画面无文字元素，无字体排版设计",
+    "mood": "庄重肃穆，威严沉稳，充满古典历史厚重感，传递出人物沉静深思的状态",
+    "quality_score": 9.8,
+    "elements": [
+      "身着红色教皇冠、红色主教袍的老年教皇人物肖像",
+      "带有金色装饰件与红色流苏的古典教廷扶手椅"
+    ],
+    "positive_features": [
+      "人物神态、不同材质的质感刻画细腻写实，精准传递出人物的身份地位与性格特质",
+      "光影运用娴熟自然，色彩沉稳和谐，构图稳重，极具艺术感染力"
+    ],
+    "improvements": [
+      "背景层次相对单一，可适当增加细微的背景细节丰富画面层次感",
+      "整体色调偏厚重暗沉，若适配现代传播审美可适当提升画面整体明度增强通透感"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1748126116.0
+}

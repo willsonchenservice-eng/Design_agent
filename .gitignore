@@ -1,0 +1,40 @@
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Node modules (if any)
+node_modules/
+
+# Large thumbnail directories - we can regenerate these
+**/images_thumbs/
+**/.thumbnails/
+design-taste-app-old/
+design-taste-app/.git/
+website/images/
+corpus/
+generations/**/result.json
+
+# Log files
+*.log
+logs/
+
+# IDE and config files
+.agent/
+.agents/
+.claude/
+.coco/
+.trae-cn/
+.trae/
+.git_old/
+
+# Skills lock (maybe not needed)
+skills-lock.json
+
+# Nested git repos
+awesome-design-md/
+design-taste-app/

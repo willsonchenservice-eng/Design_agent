@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/880+ CC0 Photos of Travel & People by João Pacheco/Others/Sikka Art Festival 2015 (2).jpg",
+  "analysis": {
+    "style": "immersive neon",
+    "colors": [
+      "橙红色",
+      "粉紫色",
+      "明黄色"
+    ],
+    "composition": "纵深分层构图，从前到后错落排列观众坐席形成空间层次感，观众视线统一朝向画面左侧内容展示区，流动光斑穿插在场景中强化氛围层次",
+    "typography": "背景采用无衬线简洁字体，阿拉伯文与英文品牌名成对重复规整排布，字体辨识度高，作为背景标识弱化存在感不干扰主场景视觉",
+    "mood": "轻松闲适、活力沉浸，充满休闲文化活动的放松愉悦感，霓虹光影烘托出热闹浪漫的活动氛围",
+    "quality_score": 8,
+    "elements": [
+      "彩色懒人沙发坐席",
+      "动态霓虹投影光斑"
+    ],
+    "positive_features": [
+      "光影色彩搭配充满活力，完美适配休闲活动的轻松调性",
+      "空间布局人性化，观众体验舒适，品牌背景露出自然不突兀"
+    ],
+    "improvements": [
+      "可优化光影分布，减少暗部细节缺失，提升整体画面通透度",
+      "可适当划分坐席功能分区，提升空间利用率与观众活动体验"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1768785784.0
+}

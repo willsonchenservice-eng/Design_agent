@@ -1,0 +1,45 @@
+# 订阅的设计源
+---
+feeds:
+  - name: "Mobbin"
+    url: "https://mobbin.design"
+    type: "gallery"
+    enabled: true
+    tags: ["mobile", "ios", "android"]
+
+  - name: "Dribbble - Product Design"
+    url: "https://dribbble.com/search/product-design"
+    type: "social"
+    enabled: false
+    tags: ["inspiration"]
+
+  - name: "Are.na - UI Components"
+    url: "https://www.are.na/xxx/ui-components"
+    type: "collection"
+    enabled: false
+    tags: ["components"]
+
+  - name: "Page Collective"
+    url: "https://pagecollective.com"
+    type: "gallery"
+    enabled: true
+    tags: ["landing-page", "web"]
+
+  - name: "App Archive"
+    url: "https://app-archive.xyz"
+    type: "gallery"
+    enabled: true
+    tags: ["mobile", "ios"]
+
+designers:
+  - name: "Sophie Alpert"
+    url: "https://sophiealpert.com"
+    tags: ["react", "design-systems"]
+
+  - name: "Steve Schoger"
+    url: "https://steveschoger.com"
+    tags: ["tailwind", "utility-first"]
+
+  - name: "Rauno Freiberg"
+    url: "https://rauno.me"
+    tags: ["interaction", "animation"]

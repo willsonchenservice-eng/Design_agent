@@ -1,0 +1,11 @@
+{"id": "1", "timestamp": "2026-04-22T10:00:00Z", "type": "init", "content": "初始反馈队列创建完成"}
+{"rating": 7, "text": "有一些值得借鉴的地方，但也有改进空间 | 信息密度优先: 在保证可读性的前提下，追求更高的信息密度... | 交互即反馈: 每个操作都应有即时、微妙的状态反馈...", "itemId": 3, "itemTitle": "E-commerce Product Page", "category": "web", "source": "AI Critic", "timestamp": "2026-04-22T17:34:31.222410"}
+{"rating": 7, "text": "功能性和美观性的平衡还可以优化 | 信息密度优先: 在保证可读性的前提下，追求更高的信息密度... | 微妙的层次感: 通过字重、间距、灰度建立层次，避免强烈对比... | 交互即反馈: 每个操作都应有即时、微妙的状态反馈...", "itemId": 7, "itemTitle": "SERES Logo", "category": "logo", "source": "AI Critic", "timestamp": "2026-04-22T17:34:31.222440"}
+{"rating": 8, "text": "暖灰色调的运用很成熟，圆角处理也很克制 | 交互即反馈: 每个操作都应有即时、微妙的状态反馈...", "itemId": 4, "itemTitle": "Floe Personalization", "category": "ui", "source": "AI Critic", "timestamp": "2026-04-22T17:34:31.222451"}
+{"rating": 8, "text": "简洁而不简单，很好地平衡了功能性和美观 | 信息密度优先: 在保证可读性的前提下，追求更高的信息密度... | 功能主义美学: 形式追随功能，装饰性元素必须有明确目的...", "itemId": 6, "itemTitle": "Meituan Logo", "category": "logo", "source": "AI Critic", "timestamp": "2026-04-22T17:34:31.222462"}
+{"rating": 9, "text": "层次感处理得非常微妙，没有过度装饰 | 微妙的层次感: 通过字重、间距、灰度建立层次，避免强烈对比... | 交互即反馈: 每个操作都应有即时、微妙的状态反馈...", "itemId": 10, "itemTitle": "Pinterest Modal", "category": "ui", "source": "AI Critic", "timestamp": "2026-04-22T17:34:31.222472"}
+{"rating": 8, "text": "信息密度恰到好处，功能优先的设计理念体现得很好 | 信息密度优先: 在保证可读性的前提下，追求更高的信息密度...", "itemId": 8, "itemTitle": "Haoyecai Logo", "category": "logo", "source": "AI Critic", "timestamp": "2026-04-22T17:35:38.406432"}
+{"rating": 8, "text": "信息密度恰到好处，功能优先的设计理念体现得很好", "itemId": 2, "itemTitle": "Crypto Dashboard Design", "category": "ui", "source": "AI Critic", "timestamp": "2026-04-22T17:35:38.406460"}
+{"rating": 8, "text": "简洁而不简单，很好地平衡了功能性和美观", "itemId": 6, "itemTitle": "Meituan Logo", "category": "logo", "source": "AI Critic", "timestamp": "2026-04-22T17:35:38.406471"}
+{"rating": 8, "text": "简洁而不简单，很好地平衡了功能性和美观", "itemId": 3, "itemTitle": "E-commerce Product Page", "category": "web", "source": "AI Critic", "timestamp": "2026-04-22T17:35:38.406481"}
+{"rating": 7, "text": "功能性和美观性的平衡还可以优化 | 信息密度优先: 在保证可读性的前提下，追求更高的信息密度...", "itemId": 7, "itemTitle": "SERES Logo", "category": "logo", "source": "AI Critic", "timestamp": "2026-04-22T17:35:38.406490"}

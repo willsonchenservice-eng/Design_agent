@@ -1,0 +1,31 @@
+{
+  "image_path": "website/images/game_《黑神话悟空》美术240908/角色原画/角色 (9).jpg",
+  "analysis": {
+    "style": "dark-fantasy, oriental grotesque with Chinese traditional religious art fusion",
+    "colors": [
+      "深炭黑",
+      "暗酒红",
+      "做旧银灰色"
+    ],
+    "composition": "居中对称构图，主体垂直放置在画面核心区域，纯深色负空间背景突出主体，底部做碎片化虚化处理营造悬浮感，视觉焦点集中于主体头部与所持莲杖",
+    "typography": "右下角采用极小字号的浅灰色无衬线细体标注信息，排版低调克制，不干扰主体视觉表达",
+    "mood": "诡异肃穆，压抑怪诞，兼具腐朽感与异化的神圣感，充满中式暗黑恐怖氛围",
+    "quality_score": 9,
+    "elements": [
+      "骨骼化异化传统神祇造像",
+      "带尖刺的卷云纹异化背光",
+      "枯金莲花法杖",
+      "破损做旧朱红法衣"
+    ],
+    "positive_features": [
+      "中式传统造像与暗黑幻想风格融合度高，风格辨识度极强",
+      "材质刻画精准细腻，腐朽、金属、织物等质感表现真实，氛围渲染到位"
+    ],
+    "improvements": [
+      "可适当增加背景弱叙事元素，补充作品世界观表达",
+      "可增加局部微动态特效设计，进一步强化异化诡谲的视觉冲击力"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1725751520.0
+}

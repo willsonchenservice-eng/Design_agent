@@ -1,0 +1,85 @@
+version: '1.0'
+last_updated: '2026-05-08T11:17:30.537470'
+name: 设计师档案
+about: 收集灵感，记录思考，慢慢形成自己的设计语言
+journal_count: 98
+design_principles:
+- name: 信息密度优先
+  description: 在保证可读性的前提下，追求更高的信息密度
+  weight: 0.6
+- name: 功能主义美学
+  description: 形式追随功能，装饰性元素必须有明确目的
+  weight: 0.6
+- name: 微妙的层次感
+  description: 通过字重、间距、灰度建立层次，避免强烈对比
+  weight: 0.1
+- name: 交互即反馈
+  description: 每个操作都应有即时、微妙的状态反馈
+visual_tokens:
+  typography:
+    preferred_fonts:
+    - Inter
+    - SF Pro
+    - Roboto Mono
+    line_height: 1.3
+    font_size_scale: minor_third
+    weight_contrast: subtle
+  spacing:
+    unit: 4px
+    rhythm: 8px grid
+    section_gap: 24-32px
+    component_gap: 8-16px
+  color:
+    palette_preference: monochromatic + 1 accent
+    background: '#F5F5F5 - #FAFAFA'
+    text_primary: '#1A1A1A'
+    text_secondary: '#666666 - #888888'
+    accent_usage: sparing
+  corner_radius:
+    preference: slight
+    range: 2px - 6px
+    note: 避免超过 8px 的圆角，除非是卡片容器
+  borders:
+    usage: subtle
+    weight: 0.5px - 1px
+    color: rgba(0,0,0,0.08) - rgba(0,0,0,0.12)
+anti_patterns:
+- name: 过度动画
+  description: 超过 300ms 的动画，或不必要的动效
+  examples:
+  - 全屏加载动画
+  - 每个元素都有入场动画
+- name: 伪极简主义
+  description: 为了"简洁"而牺牲信息密度和可发现性
+  examples:
+  - 把所有功能藏在 hamburger 里
+  - 图标没有文字标签
+- name: 强烈渐变
+  description: 饱和度高、跨色相的渐变背景
+  note: 可以接受微妙的同色系渐变
+- name: 过度圆角
+  description: 按钮/卡片圆角 > 12px
+- name: 模糊背景滥用
+  description: 玻璃态效果使用场景不当
+  examples:
+  - 主内容区用毛玻璃
+  - 多层毛玻璃叠加
+preferred_styles:
+- dark-fantasy, oriental grotesque with Chinese traditional religious art fusion
+- neoclassical academic
+- minimalist modern
+- northern renaissance classical
+- dark-fantasy, photorealistic, chinese-style
+preferred_colors:
+- 米白色
+- 白色
+- 宝蓝色
+- 黑色
+- 深灰色
+- 浅灰褐色
+- 明黄色
+- 灰褐色
+last_reflected: '2026-05-07T10:57:51.641215'
+preferred_categories:
+  ui: 2
+feedback_count: 80

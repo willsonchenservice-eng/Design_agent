@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/880+ CC0 Photos of Travel & People by João Pacheco/Dubai/Sole DXB - Part 2.jpg",
+  "analysis": {
+    "style": "realistic sports documentary",
+    "colors": [
+      "灰色",
+      "白色",
+      "宝蓝色"
+    ],
+    "composition": "高视角俯视构图，采用局部裁切方式仅呈现运动员下肢部分，利用地面白色标线做视觉引导，实体人物与地面影子形成对应关系，大面积留白强化运动延伸感",
+    "typography": "无刻意排版的字体元素，仅运动衣上的数字编号作为内容点缀出现，无额外装饰性字体",
+    "mood": "充满动感活力，传递出户外运动竞技的热血积极氛围，富有明快的运动张力",
+    "quality_score": 8,
+    "elements": [
+      "户外田径场地面标线",
+      "跑动的运动员及地面投影"
+    ],
+    "positive_features": [
+      "光影运用巧妙，实体运动员与影子的对应设计富有创意",
+      "局部裁切的表现手法有效突出了运动的动态感，画面干净明快"
+    ],
+    "improvements": [
+      "可适当保留运动员上半身内容，丰富画面信息层次",
+      "可优化裁切位置，强化地面环形标线与人物运动动线的呼应关系"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1768785860.0
+}

@@ -1,0 +1,29 @@
+{
+  "image_path": "website/images/880+ CC0 Photos of Travel & People by João Pacheco/Kenya/Kenya - Part 1 (3).jpg",
+  "analysis": {
+    "style": "brutalist folk commercial",
+    "colors": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "composition": "沿建筑立面按楼层垂直分层排布，多块独立商家招牌横向并列、信息分区明确，整体布局贴合建筑结构，内容密集填充",
+    "typography": "以无衬线字体为主，核心店名/业务名称使用大字号加粗突出，辅助信息采用小字号，通过色彩区分不同内容，排版紧凑实用，以信息传递为核心目标",
+    "mood": "充满鲜活的本土市井烟火气，朴实接地气，粗犷直白，充满生活与商业活力",
+    "quality_score": 6,
+    "elements": [
+      "独立商用信息招牌",
+      "品牌授权标识与业务宣传图案"
+    ],
+    "positive_features": [
+      "信息传递直接清晰，各商家业务、联系方式明确，实用性强",
+      "风格贴合当地市井商业环境，辨识度高，制作成本低易落地"
+    ],
+    "improvements": [
+      "统一各招牌的视觉设计规范，降低视觉杂乱感，提升整体协调性",
+      "优化小字号信息的视觉清晰度，提升远距离识别效果"
+    ]
+  },
+  "method": "vision-api",
+  "timestamp": 1768786546.0
+}
